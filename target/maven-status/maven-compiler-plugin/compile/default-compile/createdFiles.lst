@@ -1,0 +1,16 @@
+com/example/springdemo/model/Author.class
+com/example/springdemo/dto/BookResponse.class
+com/example/springdemo/config/DataInitializer.class
+com/example/springdemo/SpringDemoApplication.class
+com/example/springdemo/controller/BookController.class
+com/example/springdemo/exception/GlobalExceptionHandler.class
+com/example/springdemo/dto/BookRequest.class
+com/example/springdemo/service/AuthorService.class
+com/example/springdemo/dto/AuthorResponse.class
+com/example/springdemo/dto/AuthorRequest.class
+com/example/springdemo/repository/AuthorRepository.class
+com/example/springdemo/controller/AuthorController.class
+com/example/springdemo/model/Book.class
+com/example/springdemo/service/BookService.class
+com/example/springdemo/exception/ResourceNotFoundException.class
+com/example/springdemo/repository/BookRepository.class
